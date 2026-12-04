@@ -69,6 +69,8 @@ brew "mole"
 brew "neofetch"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
+# Port scanning utility for large networks
+brew "nmap"
 # Create, run, and share large language models (LLMs)
 brew "ollama"
 # Development kit for the Java programming language

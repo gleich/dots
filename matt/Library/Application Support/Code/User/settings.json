@@ -226,6 +226,7 @@
     "rprintln",
     "Rubba",
     "rustfmt",
+    "Rustfs",
     "rustup",
     "sdks",
     "serde",
