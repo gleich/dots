@@ -179,8 +179,6 @@ cask "google-drive"
 cask "goreleaser/tap/goreleaser"
 # Chromium-based web browser
 cask "helium-browser"
-# Homebrew's official GUI
-cask "homebrew-app"
 # Free and open-source media player
 cask "iina"
 # Vector graphics editor
