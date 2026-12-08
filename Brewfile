@@ -189,6 +189,8 @@ cask "inkscape"
 cask "kitty"
 # Photo library manager and raw image developer
 cask "lightcraft"
+# Lossless sample rate switcher for Apple Music
+cask "losslessswitcher"
 # Full TeX Live distribution without GUI applications
 cask "mactex-no-gui"
 # Sandbox construction video game
