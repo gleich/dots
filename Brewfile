@@ -145,8 +145,6 @@ brew "homebrew-zathura/zathura/zathura-pdf-poppler"
 cask "adobe-creative-cloud"
 # Integrated CAD, CAM, CAE, and PCB software
 cask "autodesk-fusion"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
 # CD burning application
 cask "burn"
 # OpenAI's official ChatGPT desktop app
@@ -159,6 +157,8 @@ cask "docker-desktop"
 cask "dotnet-sdk"
 # Developer platform
 cask "dotnet-sdk@8"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Collaborative team software
 cask "figma"
 # Web browser
@@ -189,8 +189,6 @@ cask "inkscape"
 cask "kitty"
 # Photo library manager and raw image developer
 cask "lightcraft"
-# Lossless sample rate switcher for Apple Music
-cask "losslessswitcher"
 # Full TeX Live distribution without GUI applications
 cask "mactex-no-gui"
 # Sandbox construction video game
