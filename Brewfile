@@ -39,6 +39,8 @@ brew "ffmpeg"
 brew "fish"
 # Monitor a directory for changes and run a shell command
 brew "fswatch"
+# Open Threat Exchange, Wayback Machine, and Common Crawl URL fetcher
+brew "gau"
 # GNU debugger
 brew "gdb"
 # GitHub command-line tool
@@ -111,6 +113,8 @@ brew "sox"
 brew "spim"
 # SQL linter and auto-formatter for Humans
 brew "sqlfluff"
+# Subdomain discovery tool
+brew "subfinder"
 # Nodejs-based tool for optimizing SVG vector graphics files
 brew "svgo"
 # Change macOS audio source from the command-line

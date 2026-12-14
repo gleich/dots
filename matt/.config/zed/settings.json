@@ -3,9 +3,6 @@
   "vim": {
     "use_system_clipboard": "never"
   },
-  "edit_predictions": {
-    "enabled_in_text_threads": true,
-  },
   "completions": {
     "words": "enabled",
   },
@@ -125,7 +122,6 @@
   },
   "inline_code_actions": false,
   "title_bar": {
-    "show_branch_icon": true,
     "show_user_picture": false,
   },
   "use_system_prompts": false,
