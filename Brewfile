@@ -1,4 +1,3 @@
-tap "abue-ammar/tinycast", trusted: true
 tap "anomalyco/tap"
 tap "artzainnn/tap", "https://github.com/Artzainnn/homebrew-tap", trusted: { casks: ["claudeusagebar"] }
 tap "goreleaser/tap", trusted: true
