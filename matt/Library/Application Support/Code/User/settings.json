@@ -286,7 +286,7 @@
   "emmet.showSuggestionsAsSnippets": true,
   "liveServer.settings.donotShowInfoMsg": true,
   "latex-workshop.intellisense.package.enabled": true,
-  "editor.fontFamily": "psudoFont Liga Mono",
+  "editor.fontFamily": "Lilex",
   "dart.debugExternalLibraries": true,
   "dart.debugSdkLibraries": false,
   "editor.wordWrap": "on",
@@ -608,7 +608,6 @@
   "terminal.integrated.fontWeight": "500",
   "latex-workshop.view.pdf.invert": 0,
   "terminal.integrated.fontLigatures": true,
-  "editor.fontWeight": "500",
   "workbench.colorTheme": "GitHub Dark",
   "[typst]": {
     "editor.wordSeparators": "`~!@#$%^&*()=+[{]}\\|;:'\",.<>/?",

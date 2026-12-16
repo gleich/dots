@@ -166,12 +166,16 @@ cask "etcher"
 cask "figma"
 # Web browser
 cask "firefox"
+# Monospaced bitmap typeface for programming
+cask "font-cozette"
 # Monospaced typeface for Latin and Cyrillic
 cask "font-ibm-plex-mono"
 # Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-ibm-plex-sans"
 # Sans serif designed for interface text on screens
 cask "font-inter"
+# Monospaced typeface for Latin, Greek and Cyrillic
+cask "font-lilex"
 # Lightweight PDF previewer with SyncTeX support for TeX authors
 cask "munepi/galley/galley", trusted: true
 # Terminal emulator that uses platform-native UI and GPU acceleration
