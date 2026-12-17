@@ -45,7 +45,7 @@ function _prompt_path
         return
     end
 
-    set -l path @(path basename $repo[1])
+    set -l path (path basename $repo[1])
     set -l subdir (string trim -r -c / -- "$repo[2]")
     if test -n "$subdir"
         set path $path/(prompt_pwd $subdir)
