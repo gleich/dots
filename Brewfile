@@ -169,6 +169,10 @@ cask "firefox"
 # Monospaced bitmap typeface for programming
 cask "font-cozette"
 # Monospaced typeface for Latin and Cyrillic
+cask "font-geist-mono"
+# Pixel typeface
+cask "font-geist-pixel"
+# Monospaced typeface for Latin and Cyrillic
 cask "font-ibm-plex-mono"
 # Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-ibm-plex-sans"
