@@ -58,10 +58,14 @@ brew "golangci-lint"
 brew "govulncheck"
 # Text-mode partitioning tools
 brew "gptfdisk"
+# Update binaries installed by go install
+brew "gup"
 # Smarter Dockerfile linter to validate best practices
 brew "hadolint"
 # Simple terminal UI for git commands
 brew "lazygit"
+# Mac App Store command-line interface
+brew "mas"
 # Run LLMs with MLX
 brew "mlx-lm"
 # Deep clean and optimize your Mac
@@ -323,7 +327,6 @@ vscode "yzhang.markdown-all-in-one"
 vscode "zeshuaro.vscode-python-poetry"
 go "go.mattglei.ch/scripts/amtokens"
 go "go.mattglei.ch/scripts/backups"
-go "github.com/synthient/cli/cmd"
 go "github.com/go-delve/delve/cmd/dlv"
 go "go.mattglei.ch/scripts/dots"
 go "github.com/charmbracelet/freeze"
@@ -334,9 +337,8 @@ go "github.com/haya14busa/goplay/cmd/goplay"
 go "golang.org/x/tools/gopls"
 go "github.com/cweill/gotests/gotests"
 go "github.com/josharian/impl"
-go "go.mattglei.ch/scripts/isteperm"
+go "github.com/gleich/new_yearify"
 go "go.mattglei.ch/scripts/newtracks"
-go "go.mattglei.ch/newyear"
 go "go.mattglei.ch/ritcs"
 go "github.com/synthient/cli/cmd/synthient"
 go "go.mattglei.ch/scripts/timerand"
