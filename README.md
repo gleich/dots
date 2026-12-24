@@ -3,7 +3,7 @@
 updated with [gleich/scripts/dots](https://github.com/gleich/scripts/tree/main/dots). my system configuration files.
 
 ```txt
-matt@MacBookPro-1453.lan 
+matt@MacBookPro-1822.lan 
 ------------------------ 
 OS: macOS 27.3.1 arm64 
 Host: MacBookPro18,4 
