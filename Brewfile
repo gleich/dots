@@ -8,6 +8,8 @@ tap "rokartur/betteraudio", trusted: true
 tap "stablyai/orca", trusted: { casks: ["orca"] }
 tap "steipete/tap", trusted: { casks: ["codexbar"] }
 tap "synthient/tap", trusted: { casks: ["synthient"] }
+# Simple, modern, secure file encryption
+brew "age"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Python code formatter
@@ -64,8 +66,6 @@ brew "gup"
 brew "hadolint"
 # Simple terminal UI for git commands
 brew "lazygit"
-# Mac App Store command-line interface
-brew "mas"
 # Run LLMs with MLX
 brew "mlx-lm"
 # Deep clean and optimize your Mac
@@ -202,8 +202,6 @@ cask "iina"
 cask "inkscape"
 # GPU-based terminal emulator
 cask "kitty"
-# Photo library manager and raw image developer
-cask "lightcraft"
 # Full TeX Live distribution without GUI applications
 cask "mactex-no-gui"
 # Sandbox construction video game
@@ -214,6 +212,8 @@ cask "multipass"
 cask "ngrok"
 # App to write, plan, collaborate, and get organised
 cask "notion"
+# Android file transfer
+cask "openmtp"
 # Converts and edits video, audio or image files
 cask "permute"
 # VPN client focusing on security
