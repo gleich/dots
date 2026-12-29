@@ -164,6 +164,8 @@ cask "docker-desktop"
 cask "dotnet-sdk"
 # Developer platform
 cask "dotnet-sdk@8"
+# System-wide audio equaliser
+cask "eqmac"
 # Tool to flash OS images to SD cards & USB drives
 cask "etcher"
 # Collaborative team software
@@ -232,8 +234,6 @@ cask "rectangle"
 cask "saleae-logic"
 # Application to control your PlayStation 4 or PlayStation 5
 cask "sony-ps-remote-play"
-# Removes animations when switching between Spaces
-cask "space-rabbit"
 # System monitor for the menu bar
 cask "stats"
 # Video game digital distribution service
