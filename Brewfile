@@ -30,6 +30,8 @@ brew "composer"
 brew "container"
 # Embeddable SQL OLAP Database Management System
 brew "duckdb"
+# Utilities for the ext2, ext3, and ext4 file systems
+brew "e2fsprogs"
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
